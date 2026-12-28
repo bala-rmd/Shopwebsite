@@ -1,70 +1,37 @@
-# Getting Started with Create React App
+# Raja Paints | Product Catalog
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Raja Paints helps visitors explore paint products and compare features before contacting the shop. The home page also introduces services such as color consultation, custom mixing, bulk orders and delivery.
 
-## Available Scripts
+## Explore the catalog
 
-In the project directory, you can run:
+- Browse products by category, then select an item to see its description, brands and features.
+- Use the navigation menu to explore shop services and contact information.
+- Follow the return link when a category is unavailable.
 
-### `npm start`
+## Run locally
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+With Node.js and npm installed, run:
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+```bash
+git clone https://github.com/bala-rmd/Shopwebsite.git
+cd Shopwebsite
+npm install
+npm start
+```
 
-### `npm test`
+Open [the storefront](http://localhost:3000). Run `npm run build` to create a production build in `build/`.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Project structure
 
-### `npm run build`
+| Path | Responsibility |
+| --- | --- |
+| `src/App.js` | Routes for the home, category and product pages |
+| `src/pages/Home.jsx` | Store introduction, services and contact section |
+| `src/pages/CategoryPage.jsx` | Looks up a category using the URL parameter |
+| `src/pages/ProductDetail.jsx` | Displays product information and handles missing items |
+| `src/utils/productsData` | Local catalog data |
+| `src/styles/` | Page styling |
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Scope
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+This is a frontend catalog. Product data comes from the local JavaScript module. No database or payment service is required. To add a product, follow the existing data structure, give the item a unique ID and verify that its detail page opens from the category list.
