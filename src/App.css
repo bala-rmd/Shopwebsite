@@ -1,7 +1,1 @@
-.App {
-  text-align: center;
-}
-
-.content {
-  min-height: 100vh;
-}
+/* App-level overrides kept minimal; UI is styled with Tailwind CSS */
