@@ -8,16 +8,7 @@ Raja Paints helps visitors explore paint products and compare features before co
 - Use the navigation menu to explore shop services and contact information.
 - Follow the return link when a category is unavailable.
 
-## Run locally
 
-With Node.js and npm installed, run:
-
-```bash
-git clone https://github.com/bala-rmd/Shopwebsite.git
-cd Shopwebsite
-npm install
-npm start
-```
 
 Open [the storefront](http://localhost:3000). Run `npm run build` to create a production build in `build/`.
 
